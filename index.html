@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thamizhanbu K</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<h2 class="logo">Thamizhanbu</h2>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="menu-toggle" id="menu-toggle">☰</div>
+
+</nav>
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="home">
+
+<div class="home-container">
+
+<div class="home-image">
+<img src="image/Thamizhanbu_K.jpg" alt="Profile Photo">
+</div>
+
+<div class="home-text">
+<h1>Hello, I'm Thamizhanbu K</h1>
+<p>Developer</p>
+<a href="#contact" class="hire-btn">Contact</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="about-box">
+
+<p>
+Computer Science graduate (2025) with a BTech specialization in Information Technology from Christ 
+University, Bangalore. Completed a 6-month Java Full Stack course at Besant Technologies, Bangalore, with a focus on Java, Spring, Frontend development, and MySQL. I am self-motivated, focused, and eager to learn new skills and continuously enhance my knowledge.</p>
+
+</div>
+
+</section>
+
+<!-- INTERNSHIPS -->
+
+<section id="internships">
+
+<h2>Internships</h2>
+
+<div class="internship-container">
+
+<div class="internship-card" onclick="openInternPopup('intern1')">
+<h3>Emglitz Technology</h3>
+<p>Click to view details</p>
+</div>
+
+<div class="internship-card" onclick="openInternPopup('intern2')">
+<h3>IIIC Bangalore</h3>
+<p>Click to view details</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INTERNSHIP POPUPS -->
+
+<div id="intern1" class="intern-popup">
+
+<div class="intern-popup-content">
+
+<span class="close" onclick="closeInternPopup('intern1')">&times;</span>
+
+<h2>Emglitz Technology, Coimbatore (2024)</h2>
+
+<p>
+Completed internship in Java development and created an ATM Management System. 
+The system included functionalities like withdrawal, deposit, balance enquiry 
+and authentication using MySQL database.
+</p>
+
+</div>
+
+</div>
+
+
+<div id="intern2" class="intern-popup">
+
+<div class="intern-popup-content">
+
+<span class="close" onclick="closeInternPopup('intern2')">&times;</span>
+
+<h2>Industry Institute Interaction Cell (IIIC), Bangalore (2023)</h2>
+
+<p>
+Developed a website for Janapada loka, my part of the project include creating a interface which consist list of Events 
+and Activities such as different type of tradition folk arts and detail description of different folk arts. Art event like Folk 
+dance, music, etc… and the tools and technology that we used in this very project are HTML, CSS, JavaScript and 
+Bootstrap5.
+</p>
+
+</div>
+
+</div>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="education-container">
+
+<div class="education-box">
+<h3>BTech - Information Technology</h3>
+<p>Christ University, Bangalore</p>
+<p>CGPA: 8.48  ||  Percentage: 70.27%</p>
+<p>2021 – 2025</p>
+</div>
+
+<div class="education-box">
+<h3>Higher Secondary</h3>
+<p>Velammal Knowledge Park</p>
+<p>2019 – 2021</p>
+</div>
+
+<div class="education-box">
+<h3>Secondary School</h3>
+<p>Sri Sathya Sai Matric HR Sec School</p>
+<p>2018 – 2019</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill-buttons">
+<button class="active" onclick="showSkills('programming')">Programming</button>
+<button onclick="showSkills('web')">Web</button>
+<button onclick="showSkills('tools')">Tools</button>
+</div>
+
+<div class="skill-display">
+
+<!-- DEFAULT VISIBLE -->
+<div id="programming" class="skill-group active">
+<div class="skill">Java</div>
+<div class="skill">Spring</div>
+<div class="skill">Python</div>
+<div class="skill">MySQL</div>
+</div>
+
+<div id="web" class="skill-group">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+</div>
+
+<div id="tools" class="skill-group">
+<div class="skill">Canva</div>
+<div class="skill">Microsoft Tools</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card" onclick="openPopup('project1')">
+<h3>ATM Management System</h3>
+<p>Click to view details</p>
+</div>
+
+<div class="project-card" onclick="openPopup('project2')">
+<h3>Food Delivery Website</h3>
+<p>Click to view details</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECT 1 POPUP -->
+
+<div id="project1" class="popup">
+
+<div class="popup-content project-popup">
+
+<span class="close" onclick="closePopup('project1')">&times;</span>
+
+<h2>ATM Management System</h2>
+
+<p class="project-desc">
+Developed an ATM Management System with functionalities such as withdrawal, deposit,
+balance enquiry and user authentication using Java and MySQL.
+</p>
+<p class="project-desc">Output:-</p>
+
+
+<div class="project-gallery">
+
+<img src="image/ATM/login_register_screen.png" onclick="openImage(this.src)">
+<img src="image/ATM/login_screen.png" onclick="openImage(this.src)">
+<img src="image/ATM/main_menu.png" onclick="openImage(this.src)">
+<img src="image/ATM/OUTPUT.png" onclick="openImage(this.src)">
+<img src="image/ATM/register_screen.png" onclick="openImage(this.src)">
+
+</div>
+
+</div>
+</div>
+
+
+<!-- PROJECT 2 POPUP -->
+
+<div id="project2" class="popup">
+
+<div class="popup-content project-popup">
+
+<span class="close" onclick="closePopup('project2')">&times;</span>
+
+<h2>Food Delivery Website</h2>
+
+<p class="project-desc">
+Developed a Food Delivery Web Application using React for the frontend and Spring for the backend, designed to support multiple user roles such as customers, delivery partners, and hotel management. 
+Customers can browse food items, add them to the cart, and place orders easily. Delivery partners can accept assigned orders, update the status to Out for Delivery, and mark them as Delivered. 
+The hotel management panel allows administrators to track the number of orders, monitor revenue, and assign prepared orders to delivery partners.
+</p>
+<p class="project-desc">Output:-</p>
+<p class="project-desc" style="text-align: center;">Click to play video</p>
+
+
+<div class="project-gallery">
+
+<video class="project-video" onclick="openVideo(this.querySelector('source').src)">
+<source src="video/food_delivery_app_video.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- POPUPS -->
+
+<div id="project1" class="popup">
+<div class="popup-content">
+<span class="close" onclick="closePopup('project1')">&times;</span>
+<h2>ATM Management System</h2>
+<p>Developed using Python and MySQL with features like withdraw, deposit and balance inquiry.</p>
+</div>
+</div>
+
+<div id="project2" class="popup">
+<div class="popup-content">
+<span class="close" onclick="closePopup('project2')">&times;</span>
+<h2>Janapada Loka Website</h2>
+<p>Website showing traditional folk arts and cultural events.</p>
+</div>
+</div>
+
+<div id="project3" class="popup">
+<div class="popup-content">
+<span class="close" onclick="closePopup('project3')">&times;</span>
+<h2>Portfolio Website</h2>
+<p>Responsive personal portfolio built using HTML, CSS and JavaScript.</p>
+</div>
+</div>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="contact-wrapper">
+
+<div class="contact-left">
+
+<h2>Contact Details</h2>
+
+<p><strong>Phone:</strong> +91 9360348887</p>
+
+<p><strong>Email:</strong> 
+<a href="mailto:anbumani9028@gmail.com">anbumani9028@gmail.com</a>
+</p>
+
+<p><strong>GitHub:</strong> 
+<a href=" https://github.com/Thamizh2003" target="_blank">
+https://github.com/Thamizh2003
+</a>
+</p>
+
+<p><strong>LinkedIn:</strong> 
+<a href="https://www.linkedin.com/in/thamizh2003" target="_blank">
+https://www.linkedin.com/in/thamizh2003
+</a>
+</p>
+
+<p><strong>Location:</strong> Bangalore, India</p>
+
+</div>
+
+<div class="contact-right">
+
+<h2 class="contact-title">Contact Me</h2>
+
+<form action="https://formsubmit.co/dhanamkrishanan07@gmail.com" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- IMAGE FULL VIEW POPUP -->
+
+<div id="imageViewer" class="image-viewer">
+<img id="fullImage">
+</div>
+
+<!-- VIDEO VIEWER -->
+
+<div id="videoViewer" class="video-viewer">
+
+<video id="fullVideo" autoplay muted controls></video>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
